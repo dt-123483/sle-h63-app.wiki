@@ -1,0 +1,1 @@
+操作示例基于 3.0.50，公开下载为 Android 2.4.60。 [手册首页](https://github.com/dt-123483/sle-h63-app/wiki) · [版本说明](https://github.com/dt-123483/sle-h63-app/wiki/下载与安装) · [固件操作详解](https://github.com/dt-123483/sle-h63-app/blob/main/docs/firmware.md) · [使用安全与免责声明](https://github.com/dt-123483/sle-h63-app/blob/main/README.md#免责声明)
