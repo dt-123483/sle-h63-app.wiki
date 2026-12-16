@@ -2,7 +2,7 @@
 
 **开始使用**
 
-- [PCB1 v1.2 硬件资料](https://github.com/dt-123483/sle-h63-app/blob/main/docs/hardware.md)
+- [主控板与 NFC 天线板资料](https://github.com/dt-123483/sle-h63-app/blob/main/docs/hardware.md)
 - [下载与安装](https://github.com/dt-123483/sle-h63-app/wiki/下载与安装)
 - [连接与首次认领](https://github.com/dt-123483/sle-h63-app/wiki/连接与首次认领)
 

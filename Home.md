@@ -2,7 +2,7 @@
 
 闪钥让手机钥匙和 NFC 卡共用一块 H63 控制板。手机通过蓝牙或星闪在附近直连，控制板在本地核验权限。日常使用无需注册账号，也无需移动网络。
 
-> **[3.0.50 公开测试版](https://github.com/dt-123483/sle-h63-app/releases/tag/v3.0.50)**　[安装 Android](https://github.com/dt-123483/sle-h63-app/wiki/下载与安装) · [PCB1 v1.2 硬件资料](https://github.com/dt-123483/sle-h63-app/blob/main/docs/hardware.md) · [空白板首次烧录](https://github.com/dt-123483/sle-h63-app/blob/main/docs/firmware.md#首次烧录)
+> **[3.0.50 公开测试版](https://github.com/dt-123483/sle-h63-app/releases/tag/v3.0.50)**　[安装 Android](https://github.com/dt-123483/sle-h63-app/wiki/下载与安装) · [主控板与 NFC 天线板资料](https://github.com/dt-123483/sle-h63-app/blob/main/docs/hardware.md) · [空白板首次烧录](https://github.com/dt-123483/sle-h63-app/blob/main/docs/firmware.md#首次烧录)
 >
 > 本次公开包用于负载隔离的台架测试，尚未完成空白板实烧验证。使用单板专用固件的旧设备请保留原配套包和手机钥匙。
 
